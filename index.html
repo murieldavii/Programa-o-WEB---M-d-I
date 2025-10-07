@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posicionamento em CSS</title>
+<style>
+#caixa2{
+position: fixed;
+top:0px;
+left:0px;
+height: 178px;
+width: 1920px;
+background: linear-gradient(rgb(255, 0, 21), rgba(117, 13, 13, 0.966));
+margin: 0;
+}
+.titulo-topo{
+ font-family: Georgia, 'Times New Roman', Times, serif;
+ color:aliceblue;
+ position: relative;
+ top:10px;
+ left: 600px;
+ font-size: 400%;  
+}
+#rodape-topo{
+    width: 1920px;
+    height: 40px;
+    background: linear-gradient(rgb(124, 14, 14),rgb(255, 0, 21));
+}
+.noticia1 {
+    width: 450px;
+    height: 400px;
+    background: rgb(255, 255, 255);
+    position: absolute;
+    left: 20px;
+    margin-top:80px;
+    box-sizing:border-box;
+    border-radius: 5%;
+}
+.noticia2 {
+    width: 600px;
+    height: 400px;
+    position: absolute;
+    left: 720px;
+    top:279px;
+    
+    box-sizing:border-box;
+
+}
+.titulo-noticia1{
+    position: relative;
+    top:-28px;
+    color: rgb(54, 153, 8);
+    font-size: 28px;
+    position: relative;
+    font-family: "Times New Roman";
+}
+.titulo-noticia-trump{
+    position: relative;
+    top:-28px;
+    color: rgb(206, 5, 5);
+    font-size: 40px;
+    position: relative;
+    font-family: "Times New Roman";
+}
+.lista-trump{
+    position: relative;
+    top: -50px;
+    font-family: 'arial';
+    font-size: 16px;
+    font-weight: bold;
+    list-style-type: none; /* Remove o marcador padrão para adicionar o seu */
+    list-style-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10"><circle fill="red" cx="5" cy="5" r="4"/></svg>');
+
+}
+
+</style>
+
+</head>
+<body>
+<div class="noticia2">
+    
+    <h1 class="titulo-noticia-trump">Trump diz que conversa com Lula foi 'muito boa' e fala em viagem ao Brasil</h1>
+    <ul class="lista-trump">
+     <li>Lula diz que trocou telefone com Trump: 'Ele disse que vai dar tudo certo'</li>
+     <li>Sadi: ligação entre Trump e Lula gera clima de derrota entre bolsonaristas</li>
+     <li>Jornais internacionais repercutem ligação entre Lula e Trump</li>
+    </ul>
+</div>    
+<div id="caixa2">  
+ <h1 class="titulo-topo">O GLOBO</h1>
+ <div id="rodape-topo">
+
+ </div>
+ <div class="noticia1">
+    <img class="noticiafoto" width="450px" src="https://novopainel.riopreto.sp.gov.br/uploads/Vista_aerea_Rio_Preto_b52b75b743.jpg">
+    <h1 class="titulo-noticia1">Câmeras registram 'estrondo' ouvido por moradores em cidades da região noroeste de SP</h1> 
+</div>
+
+</div>
+<div id="caixa3"></div>
+<div id="caixa4"></div>
+<div id="caixa5"></div>
+</body>
+</html>
